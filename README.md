@@ -21,3 +21,7 @@ Clone this repository and open a module folder, then run its Python files with P
 git clone https://github.com/musthafatp/Brocamp-Python.git
 cd Brocamp-Python
 ```
+
+## License
+
+MIT - see the LICENSE file. Third-party frameworks, templates and assets retain their own licenses.
